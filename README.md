@@ -28,6 +28,9 @@ Execute Django admin and create details for 10 books
 
 ## OUTPUT
 
+![Uploading Screenshot (9).png…]()
+
+
 Include the screenshot of your admin page.
 
 
